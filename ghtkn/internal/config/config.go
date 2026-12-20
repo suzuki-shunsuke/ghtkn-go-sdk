@@ -8,7 +8,7 @@ import (
 	"os"
 
 	pubconfig "github.com/suzuki-shunsuke/ghtkn-go-sdk/ghtkn/config"
-	"gopkg.in/yaml.v3"
+	"go.yaml.in/yaml/v4"
 )
 
 // Reader handles reading configuration files from the filesystem.
